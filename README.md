@@ -13,3 +13,6 @@ The fact that both programs use the exact same connection URL means that both th
 
 ## Sending and Processing Event
 ![Console](./images/send-process-event.png)
+
+## Monitoring Chart Based on Publisher
+![RabbitMQ Dashboard Chart](./images/monitoring-chart.png)
