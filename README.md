@@ -10,3 +10,6 @@ The fact that both programs use the exact same connection URL means that both th
 
 ## Running RabbitMQ as Message Broker
 ![RabbitMQ Process](./images/running-rabbitmq.png)
+
+## Sending and Processing Event
+![Console](./images/send-process-event.png)
